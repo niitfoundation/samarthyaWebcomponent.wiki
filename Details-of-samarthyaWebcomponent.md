@@ -36,4 +36,14 @@
 - this UI component is responsible for providing UI to the dynamically changing section of the profile card
 
 #### sam-dynamic-element
-- this UI 
+- this UI component contains view-elements which consist of all the elements that are displayed in profile card
+
+#### sam-dynamic-form
+- this UI component contains form elements that are used in profile card
+ 
+#### sam-dynamic-form-elements
+- UI for form elements has been mentioned in this repo
+
+#### sam-dynamic-view
+- the UI for the dynamic view 
+
