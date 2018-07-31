@@ -47,3 +47,4 @@
 #### sam-dynamic-view
 - the UI for the dynamic view 
 
+### The main package.json file, tslint file, tsconfig file are also there.
