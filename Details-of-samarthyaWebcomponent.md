@@ -26,3 +26,14 @@
 #### sam-profile-section
 - this UI component dynamically updates the information updated on the sections in candidate dashboard
 
+#### sam-profile-section-form
+- this component help fetching info from the section in candidate dashboard
+
+#### sam-profile-thumbnail
+- this component helps fetching thumbnails for samarthya profile card
+
+### sam-dynamic-section
+- this UI component is responsible for providing UI to the dynamically changing section of the profile card
+
+#### sam-dynamic-element
+- this UI 
