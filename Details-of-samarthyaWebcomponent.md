@@ -1,0 +1,28 @@
+## Details of samarthyaWebcomponent
+- this repo consists of UI that is commonly served to both platforms candidate portal as well as coordinator portal
+
+### profileSectionTest
+- contains e2e folder and webclient folder
+- webclient folder has the following 
+
+#### app folder
+- it contains services that are to be used by samarthyaWebcomponent and app component files
+
+#### assets
+- contains image files necessary 
+
+#### environments
+- contains env related files for production and development
+
+#### also contains the main DOM file and other configuration files
+
+### sam-profile
+- this section or component contains UI that belong to the profile card of a candidate that is used in both candidate portal and coordinator portal
+- components have been explained below
+
+#### sam-profile-card
+- this UI component has the UI for the profile card itself and also the services that are used in it on the client end
+
+#### sam-profile-section
+- this UI component dynamically updates the information updated on the sections in candidate dashboard
+
